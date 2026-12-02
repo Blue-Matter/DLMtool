@@ -65,7 +65,7 @@
 <li>
 <strong>Large MP library</strong>: output control (TAC), input control (effort, size limits, spatial closures), and mixed-control MPs, ranging from simple catch-based rules to model-based estimators</li>
 <li>
-<strong>Works with <code>MSEtool</code>’s <code>om</code>/<code>data</code> engine</strong>: MPs are written against the legacy <code>Data</code> and <code>Rec</code> classes, and run directly against <code>data</code>-class objects produced by <code>MSEtool</code>’s current simulation engine via automatic object conversion (<code><a href="https://msetool.openmse.com/reference/Convert.html" class="external-link">MSEtool::Convert()</a></code>)</li>
+<strong>Works with <code>openMSE 2.0</code> <code>om</code>/<code>data</code> engine</strong>: MPs are written against the legacy <code>Data</code> and <code>Rec</code> classes, and run directly against <code>data</code>-class objects produced by <code>MSEtool</code>’s current simulation engine via automatic object conversion (<code><a href="https://msetool.openmse.com/reference/Convert.html" class="external-link">MSEtool::Convert()</a></code>)</li>
 <li>
 <strong>Works with the legacy engine</strong>: MPs remain fully compatible with the original <code>OM</code>/<code>Data</code> classes for existing workflows</li>
 <li>
@@ -73,7 +73,6 @@
 <li>
 <strong>Diagnostic tools</strong>: functions for checking MP behaviour and data requirements before running a full MSE</li>
 </ul>
-<p>Not every MP maps cleanly onto the <code>om</code>/<code>data</code> engine: a small number rely on legacy-only <code>Data</code> slots (e.g., <code>Data@Abun</code>, <code>Data@FMSY_M</code>, <code>Data@BMSY_B0</code>) that <code>MSEtool</code>’s observation model does not yet populate when converting <code>data</code> to <code>Data</code>. These MPs fail with an informative error rather than silently returning an invalid recommendation; see <code>?Required</code> for each MP’s data requirements.</p>
 </div>
 <div class="section level2">
 <h2 id="installation">Installation<a class="anchor" aria-label="anchor" href="#installation"></a>

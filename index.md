@@ -10,8 +10,8 @@ strategy evaluation (MSE). It is part of the
 - **Large MP library**: output control (TAC), input control (effort,
   size limits, spatial closures), and mixed-control MPs, ranging from
   simple catch-based rules to model-based estimators
-- **Works with `MSEtool`’s `om`/`data` engine**: MPs are written against
-  the legacy `Data` and `Rec` classes, and run directly against
+- **Works with `openMSE 2.0` `om`/`data` engine**: MPs are written
+  against the legacy `Data` and `Rec` classes, and run directly against
   `data`-class objects produced by `MSEtool`’s current simulation engine
   via automatic object conversion
   ([`MSEtool::Convert()`](https://msetool.openmse.com/reference/Convert.html))
@@ -22,13 +22,6 @@ strategy evaluation (MSE). It is part of the
   easy to write and test
 - **Diagnostic tools**: functions for checking MP behaviour and data
   requirements before running a full MSE
-
-Not every MP maps cleanly onto the `om`/`data` engine: a small number
-rely on legacy-only `Data` slots (e.g., `Data@Abun`, `Data@FMSY_M`,
-`Data@BMSY_B0`) that `MSEtool`’s observation model does not yet populate
-when converting `data` to `Data`. These MPs fail with an informative
-error rather than silently returning an invalid recommendation; see
-`?Required` for each MP’s data requirements.
 
 ## Installation
 
