@@ -59,19 +59,13 @@
 
 <p>The Data-Limited Methods toolkit (<code>DLMtool</code>) is a library of over 100 data-limited management procedures (MPs) for use in fisheries management strategy evaluation (MSE). It is part of the <a href="https://openMSE.com" class="external-link">openMSE</a> collection of R packages.</p>
 <div class="section level2">
-<h2 id="openmse-20">openMSE 2.0<a class="anchor" aria-label="anchor" href="#openmse-20"></a>
-</h2>
-<p><code>DLMtool</code> 7.0 is part of the <code>openMSE</code> 2.0 release, alongside <code>MSEtool</code> 4.0. <code>MSEtool</code> 4.0 introduces a modular operating model structure, with stock, fleet, observation, and implementation components defined as independent objects, and a closed-loop MSE workflow based on <code>om</code>, <code>hist</code>, and <code>mse</code> objects, replacing the earlier <code>OM</code>, <code>Hist</code>, and <code>MSE</code> classes. The <a href="https://docs.openMSE.com" class="external-link">technical documentation</a> covers this workflow with worked examples.</p>
-<p><code>DLMtool</code>’s management procedures (MPs) predate this new structure and are written against the legacy <code>Data</code> and <code>Rec</code> classes. They remain fully supported: <code><a href="https://msetool.openmse.com/reference/Convert.html" class="external-link">MSEtool::Convert()</a></code> automatically converts between the new <code>data</code> class and the legacy <code>Data</code> class, so existing MPs run unchanged in either engine. See <a href="https://dlmtool.openmse.com/news/">NEWS</a> for details of what changed in this release.</p>
-</div>
-<div class="section level2">
 <h2 id="key-features">Key Features<a class="anchor" aria-label="anchor" href="#key-features"></a>
 </h2>
 <ul>
 <li>
 <strong>Large MP library</strong>: output control (TAC), input control (effort, size limits, spatial closures), and mixed-control MPs, ranging from simple catch-based rules to model-based estimators</li>
 <li>
-<strong>Works with <code>MSEtool</code> v4.0+</strong>: legacy MPs run directly against <code>data</code>-class objects produced by <code>MSEtool</code>’s current <code>om</code>/<code>data</code> simulation engine, via automatic object conversion (<code><a href="https://msetool.openmse.com/reference/Convert.html" class="external-link">MSEtool::Convert()</a></code>)</li>
+<strong>Works with <code>MSEtool</code>’s <code>om</code>/<code>data</code> engine</strong>: MPs are written against the legacy <code>Data</code> and <code>Rec</code> classes, and run directly against <code>data</code>-class objects produced by <code>MSEtool</code>’s current simulation engine via automatic object conversion (<code><a href="https://msetool.openmse.com/reference/Convert.html" class="external-link">MSEtool::Convert()</a></code>)</li>
 <li>
 <strong>Works with the legacy engine</strong>: MPs remain fully compatible with the original <code>OM</code>/<code>Data</code> classes for existing workflows</li>
 <li>
@@ -79,7 +73,7 @@
 <li>
 <strong>Diagnostic tools</strong>: functions for checking MP behaviour and data requirements before running a full MSE</li>
 </ul>
-<p>Not every legacy MP maps cleanly onto the new engine: a small number rely on legacy-only <code>Data</code> slots (e.g., <code>Data@Abun</code>, <code>Data@FMSY_M</code>, <code>Data@BMSY_B0</code>) that <code>MSEtool</code>’s new observation model does not yet populate when converting <code>data</code> to <code>Data</code>. These MPs fail with an informative error rather than silently returning an invalid recommendation; see <code>?Required</code> for each MP’s data requirements.</p>
+<p>Not every MP maps cleanly onto the <code>om</code>/<code>data</code> engine: a small number rely on legacy-only <code>Data</code> slots (e.g., <code>Data@Abun</code>, <code>Data@FMSY_M</code>, <code>Data@BMSY_B0</code>) that <code>MSEtool</code>’s observation model does not yet populate when converting <code>data</code> to <code>Data</code>. These MPs fail with an informative error rather than silently returning an invalid recommendation; see <code>?Required</code> for each MP’s data requirements.</p>
 </div>
 <div class="section level2">
 <h2 id="installation">Installation<a class="anchor" aria-label="anchor" href="#installation"></a>
@@ -146,7 +140,7 @@
 <ul class="list-unstyled">
 <li><a href="https://CRAN.R-project.org/package=DLMtool" class="external-link"><img src="https://www.r-pkg.org/badges/version/DLMtool" alt="CRAN status"></a></li>
 <li><a href="https://github.com/Blue-Matter/DLMtool/actions" class="external-link"><img src="https://github.com/Blue-Matter/DLMtool/workflows/R-CMD-check/badge.svg" alt="R build status"></a></li>
-<li><a href="https://github.com/blue-matter/DLMtool" class="external-link"><img src="https://img.shields.io/badge/devel%20version-7.0.0-blue.svg"></a></li>
+<li><a href="https://github.com/Blue-Matter/DLMtool" class="external-link"><img src="https://img.shields.io/github/r-package/v/Blue-Matter/DLMtool/master?label=devel%20version&amp;color=blue" alt="devel version"></a></li>
 </ul>
 </div>
 

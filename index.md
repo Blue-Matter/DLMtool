@@ -5,33 +5,15 @@ data-limited management procedures (MPs) for use in fisheries management
 strategy evaluation (MSE). It is part of the
 [openMSE](https://openMSE.com) collection of R packages.
 
-## openMSE 2.0
-
-`DLMtool` 7.0 is part of the `openMSE` 2.0 release, alongside `MSEtool`
-4.0. `MSEtool` 4.0 introduces a modular operating model structure, with
-stock, fleet, observation, and implementation components defined as
-independent objects, and a closed-loop MSE workflow based on `om`,
-`hist`, and `mse` objects, replacing the earlier `OM`, `Hist`, and `MSE`
-classes. The [technical documentation](https://docs.openMSE.com) covers
-this workflow with worked examples.
-
-`DLMtool`’s management procedures (MPs) predate this new structure and
-are written against the legacy `Data` and `Rec` classes. They remain
-fully supported:
-[`MSEtool::Convert()`](https://msetool.openmse.com/reference/Convert.html)
-automatically converts between the new `data` class and the legacy
-`Data` class, so existing MPs run unchanged in either engine. See
-[NEWS](https://dlmtool.openmse.com/news/) for details of what changed in
-this release.
-
 ## Key Features
 
 - **Large MP library**: output control (TAC), input control (effort,
   size limits, spatial closures), and mixed-control MPs, ranging from
   simple catch-based rules to model-based estimators
-- **Works with `MSEtool` v4.0+**: legacy MPs run directly against
-  `data`-class objects produced by `MSEtool`’s current `om`/`data`
-  simulation engine, via automatic object conversion
+- **Works with `MSEtool`’s `om`/`data` engine**: MPs are written against
+  the legacy `Data` and `Rec` classes, and run directly against
+  `data`-class objects produced by `MSEtool`’s current simulation engine
+  via automatic object conversion
   ([`MSEtool::Convert()`](https://msetool.openmse.com/reference/Convert.html))
 - **Works with the legacy engine**: MPs remain fully compatible with the
   original `OM`/`Data` classes for existing workflows
@@ -41,12 +23,12 @@ this release.
 - **Diagnostic tools**: functions for checking MP behaviour and data
   requirements before running a full MSE
 
-Not every legacy MP maps cleanly onto the new engine: a small number
+Not every MP maps cleanly onto the `om`/`data` engine: a small number
 rely on legacy-only `Data` slots (e.g., `Data@Abun`, `Data@FMSY_M`,
-`Data@BMSY_B0`) that `MSEtool`’s new observation model does not yet
-populate when converting `data` to `Data`. These MPs fail with an
-informative error rather than silently returning an invalid
-recommendation; see `?Required` for each MP’s data requirements.
+`Data@BMSY_B0`) that `MSEtool`’s observation model does not yet populate
+when converting `data` to `Data`. These MPs fail with an informative
+error rather than silently returning an invalid recommendation; see
+`?Required` for each MP’s data requirements.
 
 ## Installation
 
