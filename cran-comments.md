@@ -1,10 +1,14 @@
-Note to CRAN:
-A minor patch to fix issues in NEWS.md as noted by CRAN team
+## Note to CRAN Maintainers
 
-All problems have now been resolved.
+Major release (7.0.0).
+
+Adds compatibility with MSEtool's new `om`/`data` simulation engine via
+`MSEtool::Convert()`; existing MPs and the legacy `OM`/`Data` workflow
+remain fully supported.
+
 
 ## Test environments
-* local - Windows 4.5.1
+* local - Windows, R 4.6.1
 * Github actions - windows-latest (release)
 * Github actions - macOS-latest (release)
 * Github actions - ubuntu-latest (release)
@@ -12,7 +16,7 @@ All problems have now been resolved.
 * Github actions - ubuntu-latest (oldrel-1)
 
 ## R CMD check results
-There were no ERRORs or WARNINGs or NOTES
+0 ERRORs | 0 WARNINGs | 0 NOTEs
 
-## Downstream dependencies
-There are currently no downstream dependencies for this package
+## Reverse Dependencies
+There are currently no reverse dependencies for this package.

@@ -11,6 +11,7 @@ status](https://www.r-pkg.org/badges/version/DLMtool)](https://CRAN.R-project.or
 status](https://github.com/Blue-Matter/DLMtool/workflows/R-CMD-check/badge.svg)](https://github.com/Blue-Matter/DLMtool/actions)
 [![devel
 version](https://img.shields.io/github/r-package/v/Blue-Matter/DLMtool/master?label=devel%20version&color=blue)](https://github.com/Blue-Matter/DLMtool)
+[![part of openMSE](man/figures/openMSE-badge.svg)](https://openMSE.com)
 <!-- badges: end -->
 
 The Data-Limited Methods toolkit (`DLMtool`) is a library of over 100
@@ -42,6 +43,13 @@ You can install the released version of DLMtool from
 
 ``` r
 install.packages("DLMtool")
+```
+
+`DLMtool` is also installed with the other core
+[openMSE](https://openMSE.com) packages:
+
+``` r
+install.packages("openMSE")
 ```
 
 And the development version from [GitHub](https://github.com/) with:
