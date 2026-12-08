@@ -33,6 +33,14 @@ You can install the released version of DLMtool from
 install.packages("DLMtool")
 ```
 
+`DLMtool` is also installed with the other core
+[openMSE](https://openMSE.com) packages:
+
+``` r
+
+install.packages("openMSE")
+```
+
 And the development version from [GitHub](https://github.com/) with:
 
 ``` r
