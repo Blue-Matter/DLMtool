@@ -74,9 +74,9 @@ pak::pak("Blue-Matter/DLMtool")
 
 ## About
 
-<a href="https://bluematterscience.com"><img src="man/figures/bluematter.png" align="right" height="70" alt="Blue Matter Science" /></a>
+<a href="https://www.bluematterscience.com"><img src="man/figures/bluematter.png" align="right" height="70" alt="Blue Matter Science" /></a>
 `DLMtool` is developed and maintained by [Blue Matter
-Science](https://bluematterscience.com), a consultancy that provides
+Science](https://www.bluematterscience.com), a consultancy that provides
 quantitative fisheries science, stock assessment and management strategy
 evaluation (MSE) services. Blue Matter also develops the other
 [openMSE](https://openMSE.com) packages and
